@@ -1,0 +1,41 @@
+@media (max-width:84em /*1344px*/){
+  .hero{
+    max-width: 120rem;
+    gap:6.4rem;
+  }
+  h1{
+    font-size: 4.4rem;
+    margin-bottom: 2.4rem;
+  }
+}
+
+
+@media (max-width:78em /*1248px*/ ){
+    html {
+    /* 9px / 16px  */
+    font-size: 56.25%;
+  }
+   .hero{
+    padding: 0 5rem;
+   }
+}
+@media (max-width:65em   /*1050px*/   ){
+    html {
+    /* 9px / 16px  */
+    font-size: 50%;
+  }
+   .hero{
+    grid-template-columns: 1fr;
+    padding: 0 8rem;
+    gap:6.4rem;
+   }
+   .hero-img{
+  width: 60%;
+}
+   .customer-component,.hero-img-box{
+    text-align:center;
+}
+.hero-btns{
+   padding-bottom: 5rem;}
+
+}
